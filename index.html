@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>お問い合わせ</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js"></script>
+</head>
+<body>
+
+  <h1>お問い合わせ</h1>
+
+  <form id="inquiryForm">
+    <div class="item">
+      <p>お名前</p>
+      <input type="text" name="name" required maxlength="100">
+    </div>
+
+    <div class="item">
+      <p>メールアドレス</p>
+      <input type="email" name="email" required maxlength="254">
+    </div>
+
+    <div class="item">
+      <p>お問い合わせ内容</p>
+      <textarea name="message" required maxlength="5000"></textarea>
+    </div>
+
+    <button type="submit">送信する</button>
+  </form>
+
+  <p id="result"></p>
+
+</body>
+</html>

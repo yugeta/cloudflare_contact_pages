@@ -1,0 +1,72 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 80px 20px;
+  background: #f5f7fa;
+}
+h1 {
+  color: #f38020;
+}
+
+#inquiryForm{
+  display:flex;
+  gap:1.0rem;
+  width:600px;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  margin:0 auto;
+}
+
+#inquiryForm .item{
+  display:flex;
+  gap:0;
+  align-items:start;
+  justify-content:start;
+}
+#inquiryForm .item p{
+  margin:0;
+  padding:0 0 0 0.5rem;
+  width:150px;
+  height:32px;
+  background-color:#f38020;
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:start;
+  border:1px solid #f38020;
+  border-radius:0.5rem 0 0 0.5rem;
+}
+
+#inquiryForm .item input,
+#inquiryForm .item textarea{
+  display:block;
+  outline:0;
+  border:0;
+  flex:1;
+  width:100%;
+  border:1px solid #f38020;
+  width:300px;
+  border-radius:0 0.5rem 0.5rem 0;
+}
+
+#inquiryForm .item input{
+  height: 30px;
+}
+#inquiryForm .item textarea{
+  height:5.0rem;
+  border-radius:0 0.5rem 0.5rem 0.5rem;
+  resize:none;
+}
+
+#inquiryForm button{
+  background-color: #f38020;
+  color:white;
+  padding:0.5rem 2.0rem;
+  border:0;
+  border-radius:0.5rem;
+  cursor:pointer;
+}
+#inquiryForm button:hover{
+  opacity:0.7;
+}
