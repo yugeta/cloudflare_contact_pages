@@ -1,8 +1,20 @@
 const API_URL = "https://cloudflare-contact-workers.geta1972.workers.dev/";
 
-document.getElementById("inquiryForm")
-  .addEventListener("submit", async (event) => {
+class Main{
+  constructor(){
 
+  }
+
+  get target_elm(){
+    return document.getElementById("inquiryForm")
+  }
+
+  init(){
+    if(!this.target_elm){return}
+    this.target_elm.addEventListener("submit", this.submit.bind(this))
+  }
+
+  async submit(event){
     event.preventDefault();
 
     const form = event.target;
@@ -35,4 +47,13 @@ document.getElementById("inquiryForm")
     } catch (error) {
       result.textContent = error.message;
     }
-});
+  }
+}
+
+switch(document.readyState){
+  case "complete":
+  case "interactive":
+    new Main();break
+  default:
+    window.addEventListener("DOMContentLoaded",(()=>new Main()))
+}
