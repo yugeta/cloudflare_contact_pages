@@ -1,4 +1,4 @@
-const API_URL = "https://YOUR-WORKER.workers.dev/";
+const API_URL = "https://cloudflare-contact-workers.geta1972.workers.dev/";
 
 document.getElementById("inquiryForm")
   .addEventListener("submit", async (event) => {
