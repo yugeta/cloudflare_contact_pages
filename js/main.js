@@ -2,7 +2,7 @@ const API_URL = "https://cloudflare-contact-workers.geta1972.workers.dev/";
 
 class Main{
   constructor(){
-
+    this.init()
   }
 
   get target_elm(){
